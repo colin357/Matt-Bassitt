@@ -1,0 +1,45 @@
+[
+  {
+    "group": "Getting started",
+    "items": [
+      {"home": true, "q": "How do I get pre-approved for a mortgage in Bend, OR?",
+       "a": "Start an application online or give our downtown Bend office a call at 541-323-7000. We'll review your income, assets and credit, talk through your goals, and issue a pre-approval letter you can hand to your real estate agent. Most of our clients have a pre-approval in hand within a day or two of sending in their documents."},
+      {"home": true, "q": "What documents do I need to apply for a home loan?",
+       "a": "Plan on your last two years of federal tax returns (with W-2s and 1099s), your most recent 30 days of pay stubs, your last two months of bank and asset statements, statements for any mortgages or properties you already own, and any rental agreements. Self-employed borrowers should also have a recent profit and loss statement. Your mortgage advisor will give you an exact list for your situation."},
+      {"q": "How long does it take to close on a home in Central Oregon?",
+       "a": "A typical purchase closes in roughly 30 days from an accepted offer, though timelines depend on the loan program, the appraisal and how quickly paperwork comes together. Because we're local and know Central Oregon appraisers, title companies and agents, we work hard to keep your closing on schedule."},
+      {"q": "Should I work with a local lender or an online lender?",
+       "a": "Online lenders can be quick to quote, but a local lender knows the market, the appraisers and the agents, and is reachable when something comes up at the eleventh hour. Our team is in downtown Bend, picks up the phone, and has been helping Central Oregon buyers for years."}
+    ]
+  },
+  {
+    "group": "Loan programs & down payments",
+    "items": [
+      {"home": true, "q": "How much do I need for a down payment?",
+       "a": "Less than most people think. VA and USDA loans can offer 100% financing for eligible buyers, FHA loans start at 3.5% down, and some conventional loans start at 3% down. Jumbo and investment property loans usually need more. We'll show you side-by-side options so you can choose what fits your budget."},
+      {"home": true, "q": "Do you offer VA loans for veterans in Central Oregon?",
+       "a": "Yes. VA loans offer up to 100% financing with no monthly mortgage insurance, and veterans receiving VA disability benefits may qualify for reduced costs. Our branch manager, Matt Bassitt, is a veteran himself, and helping those who served become homeowners is close to our hearts. Ask us about Oregon state programs for veterans as well."},
+      {"q": "Can I use a USDA loan near Bend, Redmond or Prineville?",
+       "a": "Possibly. USDA loans are available in eligible rural and suburban areas, and parts of Central Oregon outside the larger city limits often qualify. Eligibility depends on the property's address and your household income, so send us the address and we'll check it for you."},
+      {"q": "Do you offer jumbo loans for higher-priced homes in Bend?",
+       "a": "Yes. With home prices in Bend, Sisters and Sunriver, many buyers need financing above conforming loan limits. We offer fixed and adjustable-rate jumbo options for purchases and refinances."},
+      {"q": "Can I finance a second home, vacation home or investment property?",
+       "a": "Yes. Conventional loans are available for second homes and investment properties, with a range of down payment options. We also offer cross-collateral and bridge loans for buyers who need to purchase before they sell."},
+      {"q": "Can I get a mortgage with less-than-perfect credit?",
+       "a": "Often, yes. FHA loans allow lower credit scores and higher debt-to-income ratios, and may be available two years after a bankruptcy or three years after a foreclosure or short sale. Every situation is different, so the best first step is a quick conversation."},
+      {"q": "Do you offer reverse mortgages?",
+       "a": "Yes. A reverse mortgage lets homeowners generally 62 and older access their home equity without a monthly mortgage payment, with repayment typically deferred until the home is sold or is no longer the primary residence. We're happy to walk you and your family through how it works."}
+    ]
+  },
+  {
+    "group": "About Northwestern Home Loans",
+    "items": [
+      {"home": true, "q": "What areas do you serve?",
+       "a": "We're based in downtown Bend and help buyers and homeowners across Central Oregon, including Bend, Redmond, Sisters, Sunriver, La Pine, Prineville, Madras, Powell Butte and Terrebonne, plus the Salem area. Our advisors are licensed in Oregon and several are also licensed in Washington, Idaho, California and Montana."},
+      {"q": "What does \"powered by Advantage Mortgage\" mean?",
+       "a": "Northwestern Home Loans has joined forces with Advantage Mortgage. You'll work with the same local Bend team you know, now backed by the resources and loan options of a larger mortgage company."},
+      {"q": "What is the truck in your logo?",
+       "a": "That's our 1990 military cargo truck. You'll spot it rolling through downtown Bend in the Veterans Day Parade, loaded up with veterans, co-workers, family and friends. It's a reminder of where we come from and who we serve."}
+    ]
+  }
+]

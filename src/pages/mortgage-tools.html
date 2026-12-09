@@ -1,0 +1,78 @@
+<!--
+title: Mortgage Calculator & Home Buying Checklist | Northwestern Home Loans
+description: Estimate your monthly mortgage payment for a Central Oregon home, see what documents you need, and learn the six steps of the mortgage process with Northwestern Home Loans in Bend.
+path: /mortgage-tools/
+-->
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/">Home</a> / Mortgage Tools</div>
+    <span class="eyebrow">Mortgage Tools &amp; Information</span>
+    <h1>Run the numbers</h1>
+    <p class="lede">Curious what your payment would be on a home you've got your eye on? Plug in a few numbers for a quick estimate, then give us a call for the real thing.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap calc">
+    <form id="calc" class="card" onsubmit="return false">
+      <div class="field"><label for="price">Purchase price ($)</label><input id="price" type="number" inputmode="decimal" value="650000" min="0" step="1000"></div>
+      <div class="field"><label for="down">Down payment (%)</label><input id="down" type="number" inputmode="decimal" value="10" min="0" max="100" step="0.5"></div>
+      <div class="field"><label for="rate">Interest rate (%)</label><input id="rate" type="number" inputmode="decimal" value="6.5" min="0" step="0.125"></div>
+      <div class="field"><label for="term">Loan term</label><select id="term"><option value="30">30 years</option><option value="25">25 years</option><option value="20">20 years</option><option value="15">15 years</option><option value="10">10 years</option></select></div>
+      <div class="field"><label for="tax">Property tax (% per year)</label><input id="tax" type="number" inputmode="decimal" value="1" min="0" step="0.05"></div>
+      <div class="field"><label for="ins">Home insurance ($ per year)</label><input id="ins" type="number" inputmode="decimal" value="1500" min="0" step="50"></div>
+      <div class="field full"><label for="hoa">HOA ($ per month)</label><input id="hoa" type="number" inputmode="decimal" value="0" min="0" step="10"></div>
+    </form>
+    <div class="calc-result" aria-live="polite">
+      <div>Estimated monthly payment</div>
+      <div class="big" id="r-total">$0</div>
+      <dl>
+        <dt>Principal &amp; interest</dt><dd id="r-pi">$0</dd>
+        <dt>Property taxes</dt><dd id="r-tax">$0</dd>
+        <dt>Home insurance</dt><dd id="r-ins">$0</dd>
+        <dt>HOA</dt><dd id="r-hoa">$0</dd>
+        <dt>Loan amount</dt><dd id="r-loan">$0</dd>
+      </dl>
+      <small>Estimate only. Does not include mortgage insurance and is not a loan offer or rate quote. Your actual rate and payment depend on your credit, loan program and property. Talk to an advisor for real numbers.</small>
+      <a class="btn btn-red arrow" style="margin-top:20px" href="/application/">Get Real Numbers</a>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white">
+  <div class="wrap split" style="align-items:start">
+    <div>
+      <span class="eyebrow">Mortgage Checklist</span>
+      <h2>What to gather before you apply</h2>
+      <p>Having these ready keeps your loan moving smoothly. We'll help you every step of the way.</p>
+      <img class="photo" src="/assets/img/page9.jpg" alt="Signing mortgage documents" loading="lazy" style="margin-top:20px">
+    </div>
+    <ul class="checklist">
+      <li>Prior 2 years of federal tax returns, including W-2s and 1099s</li>
+      <li>Most recent 30 days of pay stubs (W-2 employees)</li>
+      <li>Recent profit and loss statements (self-employed)</li>
+      <li>Most recent 2 months of asset and bank statements</li>
+      <li>Current mortgage or property statements</li>
+      <li>Rental agreements for any rental properties you own</li>
+      <li>Completed mortgage application</li>
+    </ul>
+  </div>
+</section>
+
+<section class="bg-sand">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">What To Expect</span>
+      <h2>The mortgage process in 6 steps</h2>
+      <p class="lede">You found a home! Here's what happens between your accepted offer and getting the keys.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Submit your application</h3><p>Send in pay stubs, tax documents and statements. Your advisor will give you a specific list.</p></div>
+      <div class="step"><h3>Processing &amp; underwriting</h3><p>The underwriter makes sure everything fits the guidelines. Requests for extra documents are common and usually no cause for concern.</p></div>
+      <div class="step"><h3>Home inspection</h3><p>Order your inspection right away. Inspectors often find repairs you can negotiate with the seller.</p></div>
+      <div class="step"><h3>Home appraisal</h3><p>The lender orders an appraisal to confirm the home's value lines up with your purchase price.</p></div>
+      <div class="step"><h3>Loan approval</h3><p>The underwriter signs off and loan documents go to the title company of your choice.</p></div>
+      <div class="step"><h3>Closing</h3><p>Sign your documents, bring your funds to close, and the keys are yours. Welcome home!</p></div>
+    </div>
+  </div>
+</section>

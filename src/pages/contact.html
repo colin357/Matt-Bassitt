@@ -1,0 +1,42 @@
+<!--
+title: Contact Us | Northwestern Home Loans, Downtown Bend OR
+description: Call 541-323-7000 or visit Northwestern Home Loans at 42 NW Greenwood Ave in downtown Bend, Oregon. Send us a message about buying or refinancing in Central Oregon.
+path: /contact/
+-->
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/">Home</a> / Contact</div>
+    <span class="eyebrow">We're Ready To Help</span>
+    <h1>Let's talk about your next home</h1>
+    <p class="lede">Call, email, stop by the office in downtown Bend, or send us a note below. We'll get right back to you.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split" style="align-items:start">
+    <div class="card">
+      <h2 style="font-size:1.7rem">Send us a message</h2>
+      <form class="contact-form" id="contact-form" data-endpoint="{{form_endpoint}}" data-email="{{email}}">
+        <div class="field"><label for="first">First name *</label><input id="first" name="first_name" required autocomplete="given-name"></div>
+        <div class="field"><label for="last">Last name *</label><input id="last" name="last_name" required autocomplete="family-name"></div>
+        <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field full"><label for="topic">I'm interested in</label><select id="topic" name="topic"><option>Buying a home</option><option>Refinancing</option><option>VA loan</option><option>Reverse mortgage</option><option>Something else</option></select></div>
+        <div class="field full"><label for="msg">Your message *</label><textarea id="msg" name="message" rows="5" required></textarea></div>
+        <div class="field full"><button class="btn btn-red arrow" type="submit">Send Message</button></div>
+        <p class="form-note field full">Please don't include sensitive information like your Social Security number. <span class="form-status" id="form-status" role="status"></span></p>
+      </form>
+    </div>
+    <div>
+      <ul class="info-list">
+        <li><strong>Phone</strong><a href="tel:{{phone_href}}">{{phone}}</a></li>
+        <li><strong>Fax</strong>{{fax}}</li>
+        <li><strong>Email</strong><a href="mailto:{{email}}">{{email}}</a></li>
+        <li><strong>Hours</strong>{{hours}}</li>
+        <li><strong>Bend Office</strong><a href="{{maps_url}}" target="_blank" rel="noopener">{{bend_street}}<br>{{bend_city}}</a></li>
+        <li><strong>Salem Office</strong>{{salem_street}}<br>{{salem_city}}</li>
+      </ul>
+      <iframe class="map" style="margin-top:28px" loading="lazy" title="Map to Northwestern Home Loans in downtown Bend" src="https://www.google.com/maps?q=42+NW+Greenwood+Ave+Suite+2,+Bend,+OR+97703&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>

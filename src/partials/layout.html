@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{url}}{{path}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Northwestern Home Loans">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}{{path}}">
+<meta property="og:image" content="{{url}}/assets/img/home-3.jpg">
+<meta name="theme-color" content="#151515">
+<link rel="icon" href="/assets/img/cropped-fav-icon-192x192.png">
+<link rel="apple-touch-icon" href="/assets/img/cropped-fav-icon-192x192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+{{jsonld}}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Central Oregon's local mortgage team · Downtown Bend</span>
+    <span><a href="tel:{{phone_href}}">{{phone}}</a> &nbsp;·&nbsp; <a href="mailto:{{email}}">{{email}}</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Northwestern Home Loans home">
+      <img src="{{logo}}" alt="" width="96" height="48">
+      <span class="brand-text">
+        <span class="brand-name">NORTHWESTERN</span>
+        <span class="brand-sub">HOME LOANS</span>
+        <span class="brand-powered">powered by {{powered_by}}</span>
+      </span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/loan-programs/">Loan Programs</a>
+      <a href="/mortgage-tools/">Mortgage Tools</a>
+      <a href="/team/">Our Team</a>
+      <a href="/reviews/">Reviews</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="btn btn-red" href="/application/">Apply Now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+{{content}}
+</main>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div>
+      <h2>Ready to talk about your next home?</h2>
+      <p>No pressure, no jargon. Just a straight answer from a local team.</p>
+    </div>
+    <div class="btn-row" style="margin:0">
+      <a class="btn btn-light arrow" href="/application/">Start Application</a>
+      <a class="btn btn-ghost" style="color:#fff;border-color:#fff" href="tel:{{phone_href}}">Call {{phone}}</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="{{logo}}" alt="Northwestern Home Loans">
+        <div class="brand-name">NORTHWESTERN HOME LOANS</div>
+        <p style="margin-top:6px">powered by {{powered_by}}</p>
+        <p>Personal service and competitive rates from a local team in the heart of downtown Bend, Oregon.</p>
+        <div class="social">
+          <a href="{{facebook}}" aria-label="Facebook" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a>
+          <a href="{{instagram}}" aria-label="Instagram" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 7c-.1-1.6-.4-3-1.6-4.2S17.6 1.3 16 1.2C14.4 1.1 9.6 1.1 8 1.2 6.4 1.3 5 1.6 3.8 2.8S2.2 5.4 2.1 7C2 8.6 2 13.4 2.1 15c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4.2-8zm-2.1 10.5a3.2 3.2 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.2 3.2 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7A3.2 3.2 0 0 1 6.6 4.3c1.3-.5 4.3-.4 5.7-.4s4.4-.1 5.7.4a3.2 3.2 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7z"/></svg></a>
+          <a href="{{linkedin}}" aria-label="LinkedIn" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/loan-programs/">Loan Programs</a></li>
+          <li><a href="/mortgage-tools/">Mortgage Calculator</a></li>
+          <li><a href="/team/">Our Team</a></li>
+          <li><a href="/reviews/">Client Reviews</a></li>
+          <li><a href="/faq/">Mortgage FAQ</a></li>
+          <li><a href="/community-involvement/">Community</a></li>
+          <li><a href="/application/">Apply Now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Bend Office</h4>
+        <p><a href="{{maps_url}}" target="_blank" rel="noopener">{{bend_street}}<br>{{bend_city}}</a></p>
+        <h4 style="margin-top:22px">Salem Office</h4>
+        <p>{{salem_street}}<br>{{salem_city}}</p>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li>Phone: <a href="tel:{{phone_href}}">{{phone}}</a></li>
+          <li>Fax: {{fax}}</li>
+          <li><a href="mailto:{{email}}">{{email}}</a></li>
+          <li>{{hours}}</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p>Northwestern Home Loans, powered by {{powered_by}}. {{powered_by}} NMLS #{{advantage_nmls}}. NWHL Inc. dba Northwestern Home Loans NMLS #{{nwhl_nmls}}. WA-CLA #{{nwhl_nmls}}, MT, OR, ID #MBL-2082517686. For licensing information, go to <a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener">nmlsconsumeraccess.org</a>.</p>
+      <p>All information contained herein is for informational purposes only and, while every effort has been made to ensure accuracy, no guarantee is expressed or implied. Any programs shown do not demonstrate all options or pricing structures. Rates, terms, programs and underwriting policies are subject to change without notice. This is not an offer to extend credit or a commitment to lend. All loans are subject to underwriting approval. Some products may not be available in all states and restrictions apply. Northwestern Home Loans has no affiliation with the US Department of Housing and Urban Development, the US Department of Veterans Affairs, the US Department of Agriculture, or any other government agency.</p>
+      <p><span class="ehl"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 1 9h3v12h16V9h3L12 2zm5 17H7V9.6l5-3.2 5 3.2V19zM8 11h8v2H8zm0 3h8v2H8z"/></svg> Equal Housing Lender</span> &nbsp;·&nbsp; © {{year}} Northwestern Home Loans &nbsp;·&nbsp; <a href="/privacy-policy/">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms-conditions/">Terms &amp; Conditions</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a href="tel:{{phone_href}}">Call Us</a>
+  <a href="/application/">Apply Now</a>
+</div>
+
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

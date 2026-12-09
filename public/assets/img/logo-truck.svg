@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 730" role="img" aria-label="Northwestern Home Loans truck logo">
+  <!-- Stand-in redraw of the Northwestern Home Loans truck mark. Replace with the original artwork when available. -->
+  <g fill="none" stroke="#111" stroke-width="9" stroke-linejoin="miter" stroke-linecap="square">
+    <!-- ground -->
+    <line x1="108" y1="716" x2="1326" y2="716"/>
+    <!-- wheels -->
+    <g id="wheel">
+      <circle cx="252" cy="552" r="166"/>
+      <circle cx="252" cy="552" r="150"/>
+      <circle cx="252" cy="552" r="88"/>
+      <circle cx="252" cy="552" r="46"/>
+      <circle cx="252" cy="552" r="21"/>
+    </g>
+    <use href="#wheel" x="894"/>
+    <!-- front bumper -->
+    <path d="M10 382 H62 V440 H38 L10 412 Z"/>
+    <path d="M62 360 L120 300 H360 L470 410 V432 H62"/>
+    <path d="M78 352 L130 312 H352 L452 412"/>
+    <!-- hood -->
+    <path d="M50 300 V245 Q50 222 80 222 Q100 196 150 194 L390 182 Q432 182 432 230 V300"/>
+    <path d="M66 300 V250 Q66 236 88 236 L380 236 V300"/>
+    <path d="M110 250 L150 290 M170 250 L210 290 M230 250 L270 290 M290 250 L330 290 M340 250 L375 285"/>
+    <rect x="398" y="228" width="30" height="62" rx="12"/>
+    <!-- fender boxes -->
+    <rect x="155" y="345" width="190" height="65"/>
+    <!-- cab -->
+    <path d="M452 72 V50 Q458 36 500 32 L660 22 V70"/>
+    <rect x="425" y="72" width="38" height="92"/>
+    <rect x="452" y="72" width="215" height="275"/>
+    <rect x="468" y="86" width="150" height="88"/>
+    <rect x="480" y="96" width="126" height="68"/>
+    <line x1="586" y1="203" x2="622" y2="203"/>
+    <line x1="660" y1="170" x2="660" y2="242"/>
+    <!-- exhaust stack -->
+    <rect x="676" y="22" width="22" height="356"/>
+    <ellipse cx="684" cy="13" rx="28" ry="9"/>
+    <!-- cab lower / step -->
+    <rect x="502" y="347" width="20" height="150"/>
+    <rect x="486" y="422" width="106" height="100"/>
+    <rect x="592" y="347" width="105" height="175"/>
+    <!-- bed rails -->
+    <rect x="700" y="136" width="564" height="40"/>
+    <rect x="700" y="188" width="694" height="34"/>
+    <path d="M760 176 V188 M860 176 V188 M960 176 V188 M1060 176 V188 M1160 176 V188 M1260 176 V188 M1360 176 V188"/>
+    <path d="M700 240 H1410 L1426 328 H700"/>
+    <path d="M720 248 V320 M930 248 V320 M1250 248 V320"/>
+    <path d="M1030 320 L1074 266 H1200 L1240 320"/>
+    <path d="M1048 330 L1080 286 H1194 L1222 330"/>
+    <rect x="886" y="300" width="22" height="22" rx="10"/>
+    <rect x="1362" y="300" width="22" height="22" rx="10"/>
+    <!-- chassis -->
+    <rect x="700" y="356" width="740" height="52"/>
+    <rect x="786" y="364" width="74" height="26"/>
+    <rect x="1060" y="356" width="164" height="52"/>
+    <rect x="712" y="416" width="246" height="94"/>
+    <line x1="780" y1="416" x2="780" y2="510"/>
+    <line x1="872" y1="416" x2="872" y2="510"/>
+    <circle cx="738" cy="436" r="13"/>
+    <path d="M1224 408 L1380 408 L1410 356"/>
+  </g>
+  <!-- red N badge -->
+  <circle cx="548" cy="258" r="48" fill="#E3202B"/>
+  <path d="M526 234 L568 292 V248 M540 256 V304" fill="none" stroke="#fff" stroke-width="7"/>
+</svg>
