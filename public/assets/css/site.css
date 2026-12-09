@@ -164,6 +164,8 @@ section{padding:96px 0}
 
 /* reviews */
 .stars{color:var(--red);letter-spacing:3px;font-size:1.1rem}
+.reviews{columns:3 320px;column-gap:22px}
+.reviews .review{break-inside:avoid;margin-bottom:22px}
 .review{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
 .review blockquote{margin:0;font-size:1.02rem}
 .review cite{font-style:normal;font-weight:600;font-size:.92rem}

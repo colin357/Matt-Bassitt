@@ -96,10 +96,10 @@ def review_write_link():
 
 
 def reviews_block(mode):
-    items = REVIEWS[:3] if mode == "home" else REVIEWS
+    items = ([r for r in REVIEWS if r.get("home")] or REVIEWS[:3]) if mode == "home" else REVIEWS
     cards = ""
     if items:
-        cards = '<div class="grid-3">' + "".join(
+        cards = '<div class="reviews">' + "".join(
             f'<article class="review"><div class="stars" aria-label="{int(r.get("rating", 5))} out of 5 stars">{"★" * int(r.get("rating", 5))}</div>'
             f'<blockquote>“{e(r["text"])}”</blockquote>'
             f'<cite>{e(r["name"])}<span>{e(r.get("detail", ""))}</span></cite></article>'
@@ -159,7 +159,7 @@ def org_jsonld():
                        "Prineville, OR", "Madras, OR", "Salem, OR", "Central Oregon"],
         "hasMap": SITE["maps_url"],
         "sameAs": [SITE["facebook"], SITE["instagram"], SITE["linkedin"]],
-        "identifier": "NMLS #" + SITE["nwhl_nmls"],
+        "identifier": "NMLS #" + SITE["advantage_nmls"],
         "employee": [{
             "@type": "Person", "name": p["name"], "jobTitle": p["role"],
             **({"identifier": "NMLS #" + p["nmls"]} if p["nmls"] else {}),

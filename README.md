@@ -50,7 +50,7 @@ Copy reviews from the CRM reputation dashboard into `src/data/reviews.json`:
 ]
 ```
 
-The first three show on the home and about pages; all of them show on `/reviews/`.
+Reviews with `"home": true` show on the home and about pages (otherwise the first three); all of them show on `/reviews/`.
 
 ## Adding closing photos
 
@@ -65,11 +65,11 @@ Put images in `public/assets/img/closings/` and list them in `src/data/closings.
 - [ ] **Logo:** `public/assets/img/logo-truck.svg` is a hand-redrawn stand-in of the
       truck logo. Replace with the original artwork (SVG preferred; or a transparent
       PNG and update `logo` in `site.json`).
-- [ ] **Advantage Mortgage NMLS:** footer uses #1770599 (from the Dec 2 call). Confirm,
-      and confirm whether NWHL's own NMLS line (#2517686) and state license numbers
-      should stay. Advantage compliance may need to approve the site.
-- [ ] **Privacy policy:** the old site's policy was LeaderOne's. `/privacy-policy/` is a
-      short interim notice; swap in Advantage Mortgage's policy.
+- [ ] **Licensing footer:** now uses Advantage Mortgage's NMLS #1770599 and state licenses
+      (copied from their site footer). The old NWHL Inc. NMLS #2517686 line was removed;
+      Advantage compliance may need to approve the site.
+- [ ] **Privacy policy:** `/privacy-policy/` is a short notice linking to Advantage
+      Mortgage's full policy. Swap in their full text if compliance prefers.
 - [ ] **Application links:** kept the current my1003app links. Advantage is moving to new
       application links (Arive). Update `apply` in `team.json` when Matt sends them.
 - [ ] **Kati Brown's apply link:** on the old site her button went to Jake Brown's
@@ -78,5 +78,5 @@ Put images in `public/assets/img/closings/` and list them in `src/data/closings.
       Set `form_endpoint` in `site.json` to a form service URL (or CRM webhook) to
       submit in the background.
 - [ ] **Salem office:** still listed — confirm it stays after the merger.
-- [ ] **Reviews & closing photos:** add from the CRM / Matt (see above).
+- [ ] **Closing photos:** add from Matt (see above). Add more reviews as they come in.
 - [ ] **DNS:** deploy, then update GoDaddy records to the new host.

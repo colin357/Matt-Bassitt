@@ -19,5 +19,9 @@
   "instagram": "https://www.instagram.com/northwesternhomeloans/",
   "linkedin": "https://www.linkedin.com/company/northwestern-loans",
   "form_endpoint": "",
-  "logo": "/assets/img/logo-truck.svg"
+  "logo": "/assets/img/logo-truck.svg",
+  "advantage_licenses": "AZ-1007781, CA-60DBO-99858, HI-2170963, ID-MBL-2081770599, MI-FL0025259, MT-1770599, OR-ML-5737, TN-1770599, TX-SML, WA MB-1770599",
+  "advantage_email": "info@findtheadvantage.com",
+  "advantage_notices": "https://findtheadvantage.com/state_and_federal_notices/",
+  "advantage_privacy": "https://findtheadvantage.com/privacy-policy"
 }
