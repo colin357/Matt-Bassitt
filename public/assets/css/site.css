@@ -95,8 +95,6 @@ section{padding:96px 0}
 .hero-photos .p2{width:52%;height:250px;bottom:0;left:0;border:8px solid var(--cream)}
 .hero-badge{position:absolute;right:0;bottom:24px;background:#fff;border-radius:var(--radius);padding:16px 20px;box-shadow:var(--shadow);font-size:.9rem;max-width:230px}
 .hero-badge strong{display:block;font-family:var(--head);font-weight:800;text-transform:uppercase;font-size:1.6rem;margin-bottom:4px;color:var(--red);line-height:1}
-.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:.92rem;color:var(--ink-2)}
-.trust span::before{content:"✓";color:var(--red);font-weight:700;margin-right:8px}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-photos{min-height:420px}.hero-photos .p1{height:300px}.hero-photos .p2{height:200px}}
 
 /* page hero */
