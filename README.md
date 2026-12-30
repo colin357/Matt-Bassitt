@@ -1,7 +1,7 @@
 # Northwestern Home Loans — website rebuild
 
 New site for **northwesternhomeloans.com** (Matt Bassitt), rebranded as
-*Northwestern Home Loans, powered by Advantage Mortgage* with the truck logo.
+*Northwestern Home Loans powered by Advantage Mortgage, Inc.* with the truck logo.
 
 Plain static HTML/CSS/JS — no framework, no monthly platform fee. Host anywhere
 (Vercel, Netlify, Cloudflare Pages) and point the GoDaddy DNS at it.
